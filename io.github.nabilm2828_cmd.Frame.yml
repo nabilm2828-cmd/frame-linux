@@ -30,7 +30,7 @@ modules:
     sources:
       - type: archive
         url: https://github.com/nabilm2828-cmd/frame-linux/releases/download/v1.41.0/Frame-Linux-x64.tar.gz
-        sha256: SHA256_TO_FILL
+        sha256: b187be1e796f8951ee305206d0056568983aebae729a1a12551b7c64c1c6e659
         strip-components: 0
       - type: script
         dest-filename: frame-run
